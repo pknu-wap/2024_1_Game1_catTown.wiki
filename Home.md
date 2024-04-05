@@ -1,0 +1,1 @@
+Welcome to the 2024_1_Game1_catTown wiki!
